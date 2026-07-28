@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Profile — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <div class="profile-topbar">
+    <a href="home.html" class="icon-btn icon-btn-floating" aria-label="Back">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </a>
+    <a href="settings.html" class="icon-btn icon-btn-floating" aria-label="Settings">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="19" r="1.5"/></svg>
+    </a>
+  </div>
+
+  <main class="profile-main">
+    <div class="cover-photo" id="coverPhoto"></div>
+
+    <div class="profile-header">
+      <div class="avatar-lg" id="profileAvatar"></div>
+
+      <div class="profile-actions">
+        <a href="edit-profile.html" class="btn btn-ghost" id="editProfileBtn">Edit Profile</a>
+      </div>
+
+      <div class="profile-identity">
+        <h1 id="profileName">Loading…</h1>
+        <span class="verified-badge" id="verifiedBadge" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 2.5 3.4-.6 1 3.3 3.2 1.4-1 3.4 1.9 2.9-2.6 2.3.4 3.5-3.5.3-1.7 3-3.1-1.5-3.1 1.5-1.7-3-3.5-.3.4-3.5-2.6-2.3 1.9-2.9-1-3.4 3.2-1.4 1-3.3 3.4.6z"/><path d="M9 12l2 2 4-4" stroke="#0a1128" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <p id="profileUsername" class="profile-username">@…</p>
+        <p id="profileBio" class="profile-bio"></p>
+      </div>
+
+      <div class="profile-stats">
+        <div class="stat">
+          <strong id="statPosts">0</strong>
+          <span>Posts</span>
+        </div>
+        <div class="stat">
+          <strong id="statFollowing">0</strong>
+          <span>Following</span>
+        </div>
+        <div class="stat">
+          <strong id="statFollowers">0</strong>
+          <span>Followers</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="profile-tabs" role="tablist">
+      <button class="feed-tab active" role="tab" aria-selected="true" data-tab="posts">Posts</button>
+      <button class="feed-tab" role="tab" aria-selected="false" data-tab="media">Media</button>
+      <button class="feed-tab" role="tab" aria-selected="false" data-tab="likes">Likes</button>
+    </nav>
+
+    <div class="empty-state reveal">
+      <div class="empty-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+      </div>
+      <h2>No posts yet</h2>
+      <p>Posts you share will show up here.</p>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Primary">
+    <a href="home.html" class="nav-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="discover.html" class="nav-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <span>Discover</span>
+    </a>
+    <a href="messages.html" class="nav-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      <span>Message</span>
+    </a>
+    <a href="profile.html" class="nav-item active">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+      <span>Profile</span>
+    </a>
+    <a href="alerts.html" class="nav-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+      <span>Alerts</span>
+    </a>
+  </nav>
+
+</div>
+
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/profile.service.js"></script>
+<script type="module" src="profile.js"></script>
+</body>
+</html>

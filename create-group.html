@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Create — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a href="discover.html" class="icon-btn" aria-label="Cancel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></a>
+    <h1 class="topbar-title">Create New</h1>
+    <span style="width:40px"></span>
+  </header>
+  <main class="edit-main">
+    <div id="formAlert" class="form-alert" role="alert"></div>
+    <nav class="discover-tabs" role="tablist" style="margin-bottom:8px;">
+      <button class="feed-tab active" data-type="group">Group</button>
+      <button class="feed-tab" data-type="community">Community</button>
+    </nav>
+    <form id="createForm" class="auth-form" style="padding:0 var(--space-4);">
+      <div class="field">
+        <label for="entityName">Name</label>
+        <div class="input-wrap"><input type="text" id="entityName" required maxlength="60"></div>
+      </div>
+      <div class="field">
+        <label for="entityDesc">Description</label>
+        <div class="input-wrap textarea-wrap"><textarea id="entityDesc" rows="3" maxlength="300"></textarea></div>
+      </div>
+      <label class="checkbox-line"><input type="checkbox" id="isPrivate"> Private (invite only)</label>
+      <button type="submit" class="btn btn-primary btn-block" id="createBtn">Create</button>
+    </form>
+  </main>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/groups.service.js"></script>
+<script type="module" src="../services/communities.service.js"></script>
+<script type="module" src="create-group.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Community — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a href="discover.html" class="icon-btn" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></a>
+    <h1 class="topbar-title">Community</h1>
+    <span style="width:40px"></span>
+  </header>
+  <main>
+    <div class="entity-cover" id="communityCover"></div>
+    <div class="entity-header">
+      <h1 class="entity-title" id="communityName">Loading…</h1>
+      <p class="entity-meta" id="communityMeta"></p>
+      <p class="entity-desc" id="communityDesc"></p>
+      <button class="btn btn-primary" id="joinBtn" style="margin-top:8px;">Join</button>
+    </div>
+    <div class="settings-section">
+      <h3>Announcements</h3>
+      <div id="announcementList"></div>
+    </div>
+  </main>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/communities.service.js"></script>
+<script type="module" src="community-detail.js"></script>
+</body>
+</html>

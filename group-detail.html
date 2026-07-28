@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Group — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a href="discover.html" class="icon-btn" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></a>
+    <h1 class="topbar-title">Group</h1>
+    <span style="width:40px"></span>
+  </header>
+  <main>
+    <div class="entity-cover" id="groupCover"></div>
+    <div class="entity-header">
+      <h1 class="entity-title" id="groupName">Loading…</h1>
+      <p class="entity-meta" id="groupMeta"></p>
+      <p class="entity-desc" id="groupDesc"></p>
+      <div style="display:flex;gap:12px;margin-top:8px;">
+        <button class="btn btn-primary" id="joinBtn">Join</button>
+        <a href="#" class="btn btn-ghost" id="openChatBtn" hidden>Open chat</a>
+      </div>
+    </div>
+  </main>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/groups.service.js"></script>
+<script type="module" src="group-detail.js"></script>
+</body>
+</html>

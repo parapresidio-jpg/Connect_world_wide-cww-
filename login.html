@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Log in — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="auth-screen">
+  <div class="orbit-ring" aria-hidden="true"></div>
+
+  <a href="../index.html" class="auth-back" aria-label="Back">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+  </a>
+
+  <div class="auth-card glass-card reveal">
+    <div class="auth-header">
+      <h1>Welcome back</h1>
+      <p>Log in to keep chatting, sharing, and connecting.</p>
+    </div>
+
+    <div id="formAlert" class="form-alert" role="alert"></div>
+
+    <form id="loginForm" class="auth-form" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <div class="input-wrap">
+          <span class="input-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          </span>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <span class="field-error" data-error-for="email"></span>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="input-wrap">
+          <span class="input-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </span>
+          <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+          <button type="button" class="input-icon" id="togglePassword" aria-label="Show password">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+        <span class="field-error" data-error-for="password"></span>
+      </div>
+
+      <div class="auth-row-between">
+        <label class="checkbox-line">
+          <input type="checkbox" id="rememberMe" checked>
+          Remember me
+        </label>
+        <a href="forgot-password.html" class="link-accent">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block" id="loginBtn">
+        <span class="btn-label">Log in</span>
+      </button>
+    </form>
+
+    <div class="divider">or continue with</div>
+    <div class="social-row">
+      <button class="btn btn-ghost" type="button" disabled>Google</button>
+      <button class="btn btn-ghost" type="button" disabled>Apple</button>
+    </div>
+
+    <p class="auth-footer">Don't have an account? <a href="register.html" class="link-accent">Sign up</a></p>
+  </div>
+</div>
+
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../utils/validators.js"></script>
+<script type="module" src="login.js"></script>
+</body>
+</html>

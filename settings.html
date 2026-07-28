@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Settings — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a href="profile.html" class="icon-btn" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></a>
+    <h1 class="topbar-title">Settings</h1>
+    <span style="width:40px"></span>
+  </header>
+  <main style="flex:1;padding-bottom:40px;">
+    <div class="settings-section">
+      <h3>Account</h3>
+      <a href="edit-profile.html" class="settings-row" style="color:inherit;">Edit Profile <span>›</span></a>
+      <a href="verification.html" class="settings-row" style="color:inherit;">Request Verification <span>›</span></a>
+      <div class="settings-row">Change Password <span>›</span></div>
+    </div>
+    <div class="settings-section">
+      <h3>Privacy & Security</h3>
+      <div class="settings-row">Private Account <div class="toggle-switch" data-key="private_account"></div></div>
+      <div class="settings-row">Blocked Users <span>›</span></div>
+    </div>
+    <div class="settings-section">
+      <h3>Notifications</h3>
+      <div class="settings-row">Push Notifications <div class="toggle-switch on" data-key="push_notifications"></div></div>
+      <div class="settings-row">Email Notifications <div class="toggle-switch on" data-key="email_notifications"></div></div>
+    </div>
+    <div class="settings-section">
+      <h3>Appearance</h3>
+      <div class="settings-row">Dark Mode <div class="toggle-switch on"></div></div>
+      <div class="settings-row">Language <span>English ›</span></div>
+    </div>
+    <div class="settings-section">
+      <button class="btn btn-ghost btn-block" id="logoutBtn" style="color:var(--cww-danger);">Log out</button>
+    </div>
+  </main>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="settings.js"></script>
+</body>
+</html>

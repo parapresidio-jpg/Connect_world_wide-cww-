@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>CWW Control — Dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="admin-shell">
+  <header class="topbar">
+    <h1 class="topbar-title">CWW Control</h1>
+    <button class="icon-btn" id="logoutBtn" aria-label="Sign out">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+    </button>
+  </header>
+
+  <nav class="admin-tabs" role="tablist">
+    <button class="feed-tab active" data-tab="overview">Overview</button>
+    <button class="feed-tab" data-tab="users">Users</button>
+    <button class="feed-tab" data-tab="verification">Verification</button>
+    <button class="feed-tab" data-tab="reports">Reports</button>
+    <button class="feed-tab" data-tab="announcements">Announce</button>
+  </nav>
+
+  <main id="adminContent" style="flex:1;"></main>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/admin.service.js"></script>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

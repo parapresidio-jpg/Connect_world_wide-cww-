@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>CWW Control</title>
+<meta name="robots" content="noindex, nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="auth-screen">
+  <div class="auth-card glass-card reveal">
+    <div class="auth-header">
+      <h1>Administrator Access</h1>
+      <p>This area is restricted to the CWW administrator account.</p>
+    </div>
+    <div id="formAlert" class="form-alert" role="alert"></div>
+    <form id="adminLoginForm" class="auth-form" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <div class="input-wrap"><input type="email" id="email" required></div>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="input-wrap"><input type="password" id="password" required></div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block" id="loginBtn">Sign in</button>
+    </form>
+  </div>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/admin.service.js"></script>
+<script type="module" src="index.js"></script>
+</body>
+</html>

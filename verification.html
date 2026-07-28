@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Get Verified — Connect World Wide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a href="settings.html" class="icon-btn" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></a>
+    <h1 class="topbar-title">Get Verified</h1>
+    <span style="width:40px"></span>
+  </header>
+  <main style="padding:var(--space-4);">
+    <div id="formAlert" class="form-alert" role="alert"></div>
+    <p style="color:var(--cww-text-secondary);font-size:14px;margin-bottom:16px;">Tell us why your account should receive the verified badge. Requests are reviewed by the CWW team.</p>
+    <form id="verifyForm" class="auth-form">
+      <div class="field">
+        <div class="input-wrap textarea-wrap"><textarea id="reason" rows="5" maxlength="500" placeholder="Explain why you should be verified…"></textarea></div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Submit Request</button>
+    </form>
+  </main>
+</div>
+<script type="module" src="../config/supabase.js"></script>
+<script type="module" src="../services/auth.service.js"></script>
+<script type="module" src="../services/verification.service.js"></script>
+<script type="module" src="verification.js"></script>
+</body>
+</html>
